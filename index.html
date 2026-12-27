@@ -56,7 +56,7 @@
       <div class="hero-frame">
         <div class="titlebar">
           <span class="tb-btn"></span><span class="tb-btn"></span><span class="tb-btn"></span>
-          <span class="tb-title">DICEVTT.EXE — SISTEMA_INICIADO</span>
+          <span class="tb-title">DICEVTT — SISTEMA_INICIADO</span>
         </div>
         <div class="hero-inner">
           <p class="hero-badge">
@@ -73,11 +73,6 @@
           </p>
 
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary"
-                    data-download-platform="windows" data-download-source="hero">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-              Baixar
-            </button>
             <a class="btn btn-discord" data-href="links.discord" data-cta="discord" data-cta-label="hero"
                data-vazio-texto="Discord em breve">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.369A19.79 19.79 0 0 0 16.558 3c-.211.375-.444.87-.608 1.262a18.27 18.27 0 0 0-5.902 0A12.64 12.64 0 0 0 9.44 3a19.74 19.74 0 0 0-3.76 1.369C2.633 8.086 1.803 11.69 2.218 15.24a19.9 19.9 0 0 0 5.993 3.03c.483-.657.914-1.354 1.285-2.087a12.9 12.9 0 0 1-2.023-.968c.17-.123.336-.252.497-.384a14.19 14.19 0 0 0 12.06 0c.163.132.33.261.497.384-.641.38-1.317.702-2.023.968.371.733.802 1.43 1.285 2.087a19.83 19.83 0 0 0 6.002-3.03c.487-4.117-.545-7.685-2.474-10.871ZM9.677 13.021c-.85 0-1.542-.79-1.542-1.762 0-.973.678-1.763 1.542-1.763.87 0 1.556.797 1.542 1.763 0 .973-.678 1.762-1.542 1.762Zm5.335 0c-.85 0-1.542-.79-1.542-1.762 0-.973.678-1.763 1.542-1.763.87 0 1.557.797 1.542 1.763 0 .973-.671 1.762-1.542 1.762Z"/></svg>
@@ -159,7 +154,7 @@
           <span class="hub-state">vídeos</span>
         </div>
         <h3>Tutoriais em vídeo</h3>
-        <p>Da instalação à criação de um sistema próprio. Cada vídeo vem com uma explicação curta do que ele cobre, para você achar direto o que precisa.</p>
+        <p>Da primeira mesa à criação de um sistema próprio. Cada vídeo vem com uma explicação curta do que ele cobre, para você achar direto o que precisa.</p>
         <span class="hub-go">Assistir →</span>
       </a>
 
@@ -521,7 +516,6 @@
             <li>Tracker de iniciativa e condições</li>
             <li>Rolagem com vantagem e desvantagem nativa</li>
           </ul>
-          <a href="#download" class="btn btn-tab" data-cta="painel-sistema" data-cta-label="quinta-edicao">Jogar quinta edição</a>
         </div>
         <aside class="panel-art" aria-hidden="true">
           <svg viewBox="0 0 200 200">
@@ -577,72 +571,13 @@
   </div>
 </section>
 
-<!-- ===================== DOWNLOAD ===================== -->
-<section id="download" class="cta">
-  <div class="container">
-    <div class="cta-box">
-      <h2 class="cta-title">A próxima sessão começa agora</h2>
-      <p class="cta-text">O DiceVTT não está disponivel na Steam <strong>ainda</strong>, esse instalador usa o código 480 (jogo Spacewar) da Steam que é voltado para desenvolvedores, você não faz login na steam, apenas deixa ela aberta que o jogo detecta e loga você. Existem limitações dadas pela propria Steam para impedir roubos, esse código existe para os desenvolvedores testarem seus jogos!</p>
-
-      <div class="download-counter">
-        <a data-href="links.githubReleases" data-cta="github-releases" data-cta-label="contador">
-          <span class="download-counter-label">// TOTAL_BAIXADO:</span>
-          <img data-src="links.badgeDownloads" alt="Total de downloads do DiceVTT">
-        </a>
-      </div>
-
-      <div class="cta-actions" style="margin-bottom:18px">
-        <button type="button" class="btn btn-primary btn-large" data-download-platform="windows" data-download-source="secao-download">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-          Baixar para Windows
-        </button>
-        <!-- <button type="button" class="btn btn-ghost btn-large" data-download-platform="linux" data-download-source="secao-download">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-          Baixar para Linux
-        </button> -->
-      </div>
-
-      <div class="cta-actions" style="margin-bottom:22px">
-        <a class="btn btn-gold btn-small" data-pagina="tutorial">Guia de instalação</a>
-        <a class="btn btn-ghost btn-small" data-pagina="tutoriais">Tutoriais em vídeo</a>
-      </div>
-
-      <p class="aviso-box"><strong>⚠ Atenção:</strong> a Steam precisa estar aberta para o DiceVTT conectar sua mesa.</p>
-
-      <!-- <div style="text-align:left;margin-top:26px">
-        <h3 style="font-family:var(--font-display);font-size:20px;margin-bottom:8px">Instalando no Linux</h3>
-        <p style="font-size:15px;color:var(--text-dim);line-height:1.7">
-          O download é o script <code>installer.sh</code>. Ele abre uma janela de confirmação e, se você aceitar,
-          cria a pasta <code>~/DiceVTT</code>, baixa o pacote do GitHub e extrai tudo sozinho.
-        </p>
-        <div class="terminal-box">
-          <div class="titlebar">
-            <span class="tb-btn"></span><span class="tb-btn"></span><span class="tb-btn"></span>
-            <span class="tb-title">TERMINAL — EXECUTAR_INSTALADOR</span>
-          </div>
-          <ol class="terminal-steps">
-            <li><span class="terminal-step-num">1</span><code>cd ~/Downloads</code></li>
-            <li><span class="terminal-step-num">2</span><code>chmod +x installer.sh</code></li>
-            <li><span class="terminal-step-num">3</span><code>./installer.sh</code></li>
-          </ol>
-        </div>
-        <p style="font-size:13px;color:var(--text-mute);line-height:1.6">
-          Pré-requisitos: <code>zenity</code>, <code>wget</code> e <code>unzip</code>. Se faltar algum,
-          instale com <code>sudo apt install zenity wget unzip</code> ou o gerenciador da sua distro.
-        </p>
-      </div> -->
-    </div>
-  </div>
-</section>
-
 <!-- ===================== COMUNIDADE ===================== -->
 <section id="comunidade" class="cta">
   <div class="container">
     <div class="cta-box">
       <h2 class="cta-title">Construa o DiceVTT com a gente</h2>
-      <p class="cta-text">O Discord é onde saem as builds de teste antes de todo mundo, e a pesquisa é onde você diz o que deve entrar primeiro.</p>
+      <p class="cta-text">Entre no Discord para conversar com a equipe e responda à pesquisa para ajudar a definir as próximas melhorias.</p>
       <ul class="modal-list" style="max-width:460px;margin:0 auto 26px;text-align:left">
-        <li>Acesso antecipado às versões de teste</li>
         <li>Conversa direta com quem desenvolve</li>
         <li>Bugs e sugestões que mudam o rumo do projeto</li>
       </ul>

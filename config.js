@@ -29,10 +29,8 @@ window.DICEVTT = {
 
     // GitHub
     github:         "https://github.com/LeanLopes01/dicevtt.github.io",
-    githubReleases: "https://github.com/LeanLopes01/dicevtt.github.io/releases/latest",
     githubSrds:     "https://github.com/LeanLopes01/Vers-o-SRDs-em-portugues",
     githubSrdsZip:  "https://github.com/LeanLopes01/Vers-o-SRDs-em-portugues/archive/refs/heads/main.zip",
-    badgeDownloads: "https://img.shields.io/github/downloads/LeanLopes01/dicevtt.github.io/total?style=for-the-badge&logo=github&label=DOWNLOADS&color=6300B0&labelColor=0d0d12",
 
     // Formulários
     formPesquisa:   "https://forms.gle/qNxmzAc98fkydkba8",
@@ -40,10 +38,6 @@ window.DICEVTT = {
 
     // Apoio
     apoiase:        "https://apoia.se/dice_vtt",                       // <- COLE AQUI o link do apoia.se
-
-    // Downloads (o de Windows é reescrito pelo version.json, veja "versao")
-    downloadWindows: "https://github.com/LeanLopes01/dicevtt.github.io/releases/download/0.4.5.14/dicevtt-0.4.5.14.exe",
-    downloadLinux:   "https://github.com/LeanLopes01/dicevtt.github.io/releases/download/setup-diceVTT-linux/installer.sh"
   },
 
   /* ---------------------------------------------------------------------
@@ -92,13 +86,6 @@ window.DICEVTT = {
       duracao: "",
       categoria: "Primeiros passos",
       texto: "Tour pela tela inicial, pelas mesas e pelo básico da interface. Se você nunca abriu o programa, comece por aqui."
-    },
-    {
-      id: "",
-      titulo: "Instalando e abrindo pela primeira vez",
-      duracao: "",
-      categoria: "Primeiros passos",
-      texto: "Instalação no Windows e no Linux, a Steam aberta em segundo plano e o que fazer se o programa não conectar."
     },
     {
       id: "",
@@ -158,9 +145,6 @@ window.DICEVTT = {
     parceiros:  { ativo: true,  menu: true,  url: "parceiros.html", nome: "Parceiros",
                   aviso: "" },
 
-    tutorial:   { ativo: true,  menu: false, url: "tutorial.html",  nome: "Guia de instalação",
-                  aviso: "" },
-
     /* Área da conta (grupo "conta" = aparece no menu do avatar e na barra
        de navegação das páginas de conta). Troque menu: true para mostrar
        alguma delas também no menu do topo. */
@@ -200,12 +184,10 @@ window.DICEVTT = {
   /* ---------------------------------------------------------------------
      7. VERSÃO DO APP
      "version"      = versão do auto-update (muda com frequência)
-     "versionSetup" = versão do instalador publicado no GitHub
      --------------------------------------------------------------------- */
   versao: {
     json: "version.json",
-    fallback: "1.0.0",
-    padraoInstalador: "https://github.com/LeanLopes01/dicevtt.github.io/releases/download/{v}/dicevtt-{v}.exe"
+    fallback: "1.0.0"
   },
 
   /* ---------------------------------------------------------------------
