@@ -21,7 +21,7 @@
     <p class="breadcrumb"><a href="index.html">Início</a> / <a href="index.html#conta">Minha conta</a> / Pagamento</p>
     <p class="page-kicker">// CONFIRMACAO_DE_PAGAMENTO</p>
     <h1 class="page-title">Pagamento</h1>
-    <p class="page-desc">A confirmação vem direto do Mercado Pago. Esta página consulta sozinha até o pagamento ser aprovado.</p>
+    <p class="page-desc">A confirmação vem direto do serviço de pagamento. Esta página consulta sozinha até o pagamento ser aprovado.</p>
   </div>
 </section>
 
@@ -60,7 +60,7 @@
     if (estado.usuario.uid === uidAtual) return;
     uidAtual = estado.usuario.uid;
     tentativa = 0;
-    area.innerHTML = '<p class="status-msg">Consultando o Mercado Pago…</p>';
+    area.innerHTML = '<p class="status-msg">Consultando o pagamento…</p>';
     verificar();
   });
 
@@ -153,7 +153,7 @@
       var seguindo = agendar();
       var checkout = dvUrlSegura(a.checkoutUrl);
       return caixa('<span class="selo selo-alerta">AGUARDANDO</span>', "Assinatura em processamento",
-        "O Mercado Pago ainda está confirmando a primeira cobrança. " +
+        (q.get("resultado") === "cancelado" ? "Você saiu antes de pagar e nada foi cobrado. " : "Ainda não recebemos a confirmação da primeira cobrança. ") +
         (seguindo ? "Esta página está consultando sozinha." : "Isso pode levar alguns minutos; o acesso libera sozinho."),
         BOTAO_VERIFICAR + (checkout ? '<a class="btn btn-ghost btn-small" href="' + E(checkout) + '">Voltar ao pagamento</a>' : ''));
     }

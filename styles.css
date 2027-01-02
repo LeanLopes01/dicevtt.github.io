@@ -1144,3 +1144,27 @@ kbd {
 .painel-saudacao p { font-family: var(--font-mono); font-size: 17px; color: var(--text-mute); }
 .hub-card .hub-num { flex: none; font-family: var(--font-display); font-weight: 900; font-size: 34px; line-height: 1; color: #fff; }
 .hub-num small { font-family: var(--font-mono); font-weight: 400; font-size: 17px; color: var(--text-mute); margin-left: 6px; }
+
+/* Assinatura das Guildas (assinatura.js) */
+.guilda-status .guilda-aviso { flex-basis: 100%; }
+.guilda-nota { font-size: 13px; color: var(--text-mute); margin: 14px 0 20px; }
+.guilda-obra { border: 1px solid var(--gold); background: rgba(255,190,60,.07); padding: 16px 18px; margin: 4px 0 20px; }
+.guilda-obra p { margin: 10px 0 0; color: var(--text-dim); line-height: 1.6; }
+.guilda-obra strong, .guilda-explica strong { color: #fff; }
+.guilda-explica { margin: 10px 0 22px; padding-left: 20px; display: grid; gap: 8px; color: var(--text-dim); line-height: 1.6; list-style: disc; }
+#guilda .mini-btn { white-space: nowrap; }
+.uso-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 10px 0 20px; }
+.uso > div:first-child { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; color: var(--text-dim); margin-bottom: 6px; }
+.uso-barra { height: 6px; background: rgba(255,255,255,.1); overflow: hidden; }
+.uso-barra i { display: block; height: 100%; background: var(--primary-blue); }
+.uso-barra.is-cheia i { background: var(--gold); }
+.periodos { display: flex; gap: 8px; margin: 10px 0 14px; }
+.tabela-rolagem { overflow-x: auto; margin: 10px 0 20px; }
+.tabela-planos { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabela-planos th, .tabela-planos td { padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(255,255,255,.1); color: var(--text-dim); font-weight: 400; }
+.tabela-planos thead th { color: var(--text-main, #fff); font-weight: 700; vertical-align: bottom; }
+.tabela-planos thead small { display: block; color: var(--gold); font-family: var(--font-mono); font-size: 16px; font-weight: 400; }
+.tabela-planos a { color: var(--primary-blue); }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* A tabela rola dentro do cartão em vez de alargar a página no celular */
+.perfil-secoes, .perfil-secoes > * { min-width: 0; }
